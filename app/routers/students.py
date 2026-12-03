@@ -58,7 +58,7 @@ def update_student(student_id: int, student_data: UpdateStudent, db_path: db_pat
             detail="Fields cannot be null"
         )
 
-    student = update_a_student(student_id, updates.get('name', existing_name), updates.get('course', existing_course))
+    student = update_a_student(student_id, updates.get('name', existing_name), updates.get('course', existing_course), db_path)
     if student == 0:
         raise HTTPException(
             status_code=404,

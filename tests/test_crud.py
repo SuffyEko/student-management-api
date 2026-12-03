@@ -21,8 +21,8 @@ def db_connection_and_creation(create_test_path):
     command = '''
         CREATE TABLE IF NOT EXISTS students (
         id INTEGER PRIMARY KEY,
-        name TEXT,
-        course TEXT
+        name TEXT NOT NULL CHECK(LENGTH(TRIM(name)) > 0),
+        course TEXT NOT NULL CHECK(LENGTH(TRIM(course)) > 0)
         )
         '''
 
