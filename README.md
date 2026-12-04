@@ -72,6 +72,8 @@ Invalid request data returns HTTP `422 Unprocessable Entity`.
 
 ## Installation and Setup
 
+Tested with Python 3.12
+
 ### 1. Clone the repository
 
 ```bash
@@ -121,6 +123,13 @@ FastAPI automatically generates interactive API documentation, allowing users to
 ## Running Tests
 
 This project uses Pytest for automated testing.
+
+With the virtual environment activated and `requirements.txt` already installed,
+install the test dependencies:
+
+```bash
+python -m pip install pytest==9.2.0 httpx2==2.16.0
+```
 
 Run the complete test suite:
 
